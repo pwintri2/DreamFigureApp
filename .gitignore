@@ -1,0 +1,20 @@
+# Build products
+Build/
+.build/
+DerivedData/
+*.app
+
+# Xcode and SwiftPM user state
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+
+# macOS and logs
+.DS_Store
+*.log
